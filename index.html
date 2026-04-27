@@ -216,7 +216,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:1
 const PWD_HASH_KEY='revi_admin_hash';
 async function sha256(str){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(str));return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('')}
 let defaultHash=null;
-async function initAuth(){defaultHash=await sha256('revi2024');if(!localStorage.getItem(PWD_HASH_KEY))localStorage.setItem(PWD_HASH_KEY,defaultHash)}
+async function initAuth(){defaultHash=await sha256('ReviPeople116');if(!localStorage.getItem(PWD_HASH_KEY))localStorage.setItem(PWD_HASH_KEY,defaultHash)}
 initAuth();
 function getStoredHash(){return localStorage.getItem(PWD_HASH_KEY)||defaultHash}
 let userRole=null;
